@@ -1,0 +1,135 @@
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #000;
+      color: #fff;
+    }
+
+    header {
+      background: #f4b400;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 40px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 20px;
+      color: #000;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #000;
+      font-weight: bold;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 40px;
+    }
+
+    .hero-text {
+      max-width: 50%;
+    }
+
+    .hero-text h2 {
+      font-size: 26px;
+    }
+
+    .hero-text p {
+      color: #aaa;
+      font-size: 14px;
+    }
+
+    .hero button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #f4b400;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .hero img {
+      border-radius: 10px;
+      max-width: 250px;
+    }
+
+    .contact {
+      padding: 40px;
+    }
+
+    .contact h3 {
+      color: #f4b400;
+    }
+
+    .contact input {
+      width: 100%;
+      margin: 10px 0;
+      padding: 10px;
+      border: 1px solid #f4b400;
+      border-radius: 20px;
+      background: #000;
+      color: #f4b400;
+    }
+  .contact input::placeholder {
+    color: #f4b400; 
+    opacity: 1; 
+}
+
+
+    .contact .row {
+      display: flex;
+      gap: 10px;
+    }
+
+    .contact button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #f4b400;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      font-weight: bold;
+      
+    }
+    .submitButton{
+        text-align: center;
+    }
+
+    table {
+      width: 90%;
+      margin: 40px auto;
+      border-collapse: collapse;
+      text-align: left;
+      border: 2px solid #f4b400;
+    }
+
+    th, td {
+      border-left: 1px solid #f4b400;
+      padding: 10px;
+      color: #f4b400;
+    }
+
+    th {
+      background: #000;
+      color: #f4b400;
+         border: 2px solid #f4b400;
+
+    }
+
+    .footer-row {
+      background: #f4b400;
+      color: #000 !important;
+      font-weight: bold;
+    }
+     .footer-row td{
+      color: #000 !important;
+      font-weight: bold;
+    }
